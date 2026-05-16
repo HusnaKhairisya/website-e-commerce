@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamory Jewellery | Checkout</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<div class="animated-bg">
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+    <div class="floating-shape shape-4"></div>
+</div>
+
+<nav>
+    <div class="logo">
+        <i class="fas fa-gem"></i> Glamory Jewellery
+    </div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="payment.html" class="active">Payment</a></li>
+        <li><a href="#" id="cart-icon"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a></li>
+    </ul>
+</nav>
+
+<section class="payment-section">
+    <h2>Secure <span class="gold-text">Payment</span></h2>
+    <div class="payment-container">
+        <div class="payment-methods">
+            <h3>Select Payment Method</h3>
+            <div class="payment-options">
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="toyyibpay" checked>
+                     ToyyibPay
+                </label>
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="paypal">
+                    <i class="fab fa-paypal"></i> PayPal
+                </label>
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="billplz">
+                    <i class="fas fa-university"></i> BillPlz
+                </label>
+            </div>
+            
+            <div class="bank-details" id="bank-details">
+                <h4>Bank Transfer Account (ToyyibPay / BillPlz)</h4>
+                <p><strong>Bank:</strong> Maybank</p>
+                <p><strong>Account Name:</strong> Luxe Jewellery Sdn Bhd</p>
+                <p><strong>Account Number:</strong> 5123 4567 8901</p>
+                <p><strong>Swift Code:</strong> MBBEMYKL</p>
+                <p class="note">* After checkout, you will receive payment instructions via email.</p>
+            </div>
+
+            <!-- Custom Account Section - You can edit your account number here -->
+            <div class="custom-account">
+                <h4><i class="fas fa-edit"></i> Your Business Account Details</h4>
+                <div class="account-fields">
+                    <div class="field">
+                        <label>Bank Name:</label>
+                        <input type="text" id="bank-name" value="Maybank" placeholder="Enter bank name">
+                    </div>
+                    <div class="field">
+                        <label>Account Name:</label>
+                        <input type="text" id="acc-name" value="Luxe Jewellery Sdn Bhd" placeholder="Enter account name">
+                    </div>
+                    <div class="field">
+                        <label>Account Number:</label>
+                        <input type="text" id="acc-number" value="5123 4567 8901" placeholder="Enter account number">
+                    </div>
+                    <button id="update-account" class="btn-update">Update Account Details</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-summary">
+            <h3>Your Cart</h3>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Total: RM <span id="cart-total">0.00</span></strong>
+            </div>
+            <button id="checkout-btn" class="btn-checkout">Proceed to Checkout</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; Glamory Jewellery | Authentic Gold & Silver</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
